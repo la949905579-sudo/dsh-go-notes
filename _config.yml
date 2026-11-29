@@ -9,3 +9,5 @@ permalink: /:year/:month/:day/:title.html
 markdown: kramdown
 show_excerpts: true
 future: true
+header_pages:
+  - about.md
