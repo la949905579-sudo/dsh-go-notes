@@ -11,6 +11,7 @@
 - [自动运维底座：单入口、保险丝、可观测](https://la949905579-sudo.github.io/dsh-go-notes/2026/11/30/ops-safety-net.html)（2026-11-30）
 - [多会话协作：写域、派单、回执](https://la949905579-sudo.github.io/dsh-go-notes/2026/11/30/multi-session.html)（2026-11-30）
 - [给 AI 立规矩：可审计的授权与自划边界](https://la949905579-sudo.github.io/dsh-go-notes/2026/11/30/authorized-autonomy.html)（2026-11-30）
+- [成长怎么判断：从 KPI 到自我观察](https://la949905579-sudo.github.io/dsh-go-notes/2026/11/30/growth-and-selfreview.html)（2026-11-30）
 
 ## 许可
 
