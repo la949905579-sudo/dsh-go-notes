@@ -2,7 +2,9 @@ title: dsh-go notes
 description: 本地优先的个人 AI 记忆与自动化运维：设计说明、证据与教训
 theme: minima
 lang: zh-CN
+timezone: Asia/Shanghai
 url: "https://la949905579-sudo.github.io"
 baseurl: "/dsh-go-notes"
+permalink: /:year/:month/:day/:title.html
 markdown: kramdown
 show_excerpts: true
