@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "自动运维底座：单入口、保险丝、可观测"
-date: 2026-11-30 03:10:00 +0800
+date: 2026-11-30 02:50:00 +0800
 categories: ops reliability automation
 ---
 

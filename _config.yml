@@ -8,3 +8,4 @@ baseurl: "/dsh-go-notes"
 permalink: /:year/:month/:day/:title.html
 markdown: kramdown
 show_excerpts: true
+future: true
