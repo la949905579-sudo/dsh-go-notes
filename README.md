@@ -8,6 +8,7 @@
 ## 文章
 
 - [给个人 AI 做本地记忆：我们踩过的 5 个坑与取舍](https://la949905579-sudo.github.io/dsh-go-notes/2026/11/30/local-first-memory.html)（2026-11-30）
+- [自动运维底座：单入口、保险丝、可观测](https://la949905579-sudo.github.io/dsh-go-notes/2026/11/30/ops-safety-net.html)（2026-11-30）
 
 ## 许可
 
